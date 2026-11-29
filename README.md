@@ -2,6 +2,8 @@
 
 A GitHub Pages-ready personal planner website that saves data locally in the browser.
 
+[Open the live demo](https://shahariarfahimdev.github.io/fahimOS-1.0/index.html)
+
 ## Features
 
 - Forever daily planner with half-hour blocks
