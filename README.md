@@ -104,3 +104,9 @@ GitHub Pages can host the website, but it cannot run `api/assistant.js`. If you 
 ## Data Notes
 
 The app uses browser local storage for planner data and IndexedDB for uploaded file contents. Data stays on the same browser/device unless you export and import the JSON backup. Very large files may still exceed browser storage limits.
+
+## Portfolio navigation
+
+**Earlier release · Project 24 of 27.** Original FahimOS release; [current portfolio version](https://github.com/shahariarfahimdev/FahimOS-2.0.2).
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
